@@ -1,1 +1,2 @@
-Welcome to the Small wiki!
+[Small wiki](https://github.com/wequick/Small/wiki)!
+
